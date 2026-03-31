@@ -4,7 +4,7 @@
 
 ## Student Information
 
-- **Student Name:** Samyak Parimal  
+- **Student Name:** Samyak Parimal 
 - **Registration Number:** 24BEY10082 
 - **Program:** B.Tech Computer Science and Engineering  
 - **Specialization:** E COM Technology  

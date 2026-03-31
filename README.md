@@ -4,10 +4,10 @@
 
 ## Student Information
 
-- **Student Name:** Aryan Katwal  
-- **Registration Number:** 24BCG10101  
+- **Student Name:** Samyak Parimal  
+- **Registration Number:** 24BEY10082 
 - **Program:** B.Tech Computer Science and Engineering  
-- **Specialization:** Gaming Technology  
+- **Specialization:** E COM Technology  
 - **University:** VIT Bhopal University  
 - **Course:** Open Source Software
 
@@ -257,8 +257,8 @@ The project strengthened knowledge of Linux scripting, system-level operations, 
 
 ## Author
 
-- **Name:** Aryan Katwal  
-- **Registration Number:** 24BCG10101  
+- **Name:** Samyak Parimal 
+- **Registration Number:** 24BEY10082 
 - **Program:** B.Tech Computer Science and Engineering  
-- **Specialization:** Gaming Technology  
+- **Specialization:** E COM Technology  
 - **Institution:** VIT Bhopal University
